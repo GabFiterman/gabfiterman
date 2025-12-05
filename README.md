@@ -41,4 +41,4 @@ Com background em Design Gráfico, atuo na intersecção entre engenharia comple
 ### 📬 Contato
 
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/gabfiterman)
-[![Portfolio](https://img.shields.io/badge/Sete_Janelas-Portfolio-purple?style=flat)](LINK_DO_SEU_PORTFOLIO_AQUI)
+[![Portfolio](https://img.shields.io/badge/Sete_Janelas-Portfolio-purple?style=flat)](https://setejanelas.com.br/c/projetos)
